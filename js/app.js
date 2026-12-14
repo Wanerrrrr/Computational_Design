@@ -79,7 +79,8 @@ const filterDefinitions = [
   ["all", "All"],
   ["cdw", "CDW"],
   ["mapping", "Mapping"],
-  ["research", "Research"]
+  ["research", "Research"],
+  ["hcdi", "HCDI"]
 ];
 
 let gallery = null;
@@ -271,7 +272,8 @@ function renderIndex() {
   const groups = [
     ["Computational Design Workflows", allProjects.filter((project) => project.course === "cdw")],
     ["Mapping Systems", allProjects.filter((project) => project.course === "mapping")],
-    ["Design Research", allProjects.filter((project) => project.course === "research")]
+    ["Design Research", allProjects.filter((project) => project.course === "research")],
+    ["HCDI", allProjects.filter((project) => project.course === "hcdi")]
   ];
 
   groups.forEach(([label, projects]) => {

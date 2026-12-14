@@ -383,5 +383,19 @@ window.PROJECTS = [
       ["assets/images/design-research/slope-analyzer/05.jpg", "Applying the tool to Washington Heights"],
       ["assets/images/design-research/slope-analyzer/06.jpg", "Interactive web-map views"]
     ]
+  },
+  {
+    id: "pace",
+    number: "15",
+    course: "hcdi",
+    courseName: "HCDI",
+    title: "Pace",
+    kicker: "Human-Centered Design · Transit App",
+    year: "2026",
+    summary: "An NYC transit app concept connecting official MTA updates and real-time commuter reports with daily schedules.",
+    detailLayout: "full-media",
+    images: [
+      ["assets/images/hcdi/pace/01.png", "Pace — transit app prototype, commuter community, and journey storyboard"]
+    ]
   }
 ];
